@@ -1,0 +1,6 @@
+Day 0 Preparation Completed
+
+Topics:
+- GitHub setup
+- Repository creation
+- Folder organization
